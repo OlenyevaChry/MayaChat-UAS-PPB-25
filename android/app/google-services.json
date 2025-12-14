@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "977383713816",
+    "project_id": "mayachat755173",
+    "storage_bucket": "mayachat755173.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:977383713816:android:f5cf98a65f22e48a38e76d",
+        "android_client_info": {
+          "package_name": "com.mayachat.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "977383713816-gu5dafo2fnk1qold41o47kk460ksk6pd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mayachat.app",
+            "certificate_hash": "3adcc333ff9da72ac675f75570826d2e7d946e2e"
+          }
+        },
+        {
+          "client_id": "977383713816-rc62rsibeust96qb4l13um2b5okjhj7r.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBa93EUD3tQzz5eoN3CJsSIU24oIp4xUrI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "977383713816-rc62rsibeust96qb4l13um2b5okjhj7r.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
